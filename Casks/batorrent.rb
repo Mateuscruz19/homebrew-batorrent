@@ -1,6 +1,6 @@
 cask "batorrent" do
-  version "3.0.1"
-  sha256 "76d9ab5171aa5f2b2d089a24a4565c645060745a117616963db00bca25604c6b"
+  version "5.0.0"
+  sha256 "cfc38bef4894e3f6fd652d6cfbff72b2e2bc29b28debdb0047f0ae6083b33ed1"
 
   url "https://github.com/Mateuscruz19/BAT-Torrent/releases/download/v#{version}/BATorrent-macos-arm64.dmg"
   name "BATorrent"
